@@ -1,0 +1,8 @@
+data/*
+!data/README.md
+!data/.gitkeep
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.joblib
+!app/*.joblib
