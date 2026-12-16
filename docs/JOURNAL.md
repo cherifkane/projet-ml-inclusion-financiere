@@ -6,3 +6,4 @@
 | 14/12/2026 | Mouhamad | Choix du seuil, évaluation sur le test, erreurs par pays et milieu, importance des variables |
 | 14/12/2026 | Mouhamad | Analyse des erreurs, limites et recommandations |
 | 16/12/2026 | Cherif Gorgui | Exécution et vérification de l'exploration, du Pipeline et de la référence | Préparer le PowerPoint |
+| 14/12/2026 | Mouslimatou | Exécution et vérification des 5 modèles et du réglage (GridSearchCV) | Test sur un pays non vu et k-means |
