@@ -7,4 +7,4 @@ Lancement local, depuis la racine du projet :
 
 Tests : python app/test_app.py
 
-Lien en ligne : A_COMPLETER
+Lien en ligne : https://projet-ml-inclusion-financiere.streamlit.app/
